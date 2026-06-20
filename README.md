@@ -199,7 +199,7 @@ Jaiveer MG
 
 🐙 GitHub: https://github.com/Jaiveer08
 
-💼 LinkedIn: Add your LinkedIn profile URL
+💼 LinkedIn: https://www.linkedin.com/in/jaiveer-m-g
 
 🌐 Portfolio: https://portfolio-nexu.onrender.com
 

@@ -1,0 +1,20 @@
+[
+  {
+    "title": "CareerLens - AI Resume Analyzer",
+    "description": "ATS scoring and NLP-based skill gap analysis platform that evaluates resumes against job descriptions and provides personalized recommendations.",
+    "tech": ["Python", "NLP", "Streamlit"],
+    "image": "careerlens.jpeg",
+    "github": "https://github.com/Jaiveer08/Careerlens",
+    "live": "https://careerlens-g856q2nytc7nmargangulf.streamlit.app/"
+  },
+
+  {
+    "title": "LabMate - Real-Time Lab Monitoring System",
+    "description": "Real-time laboratory monitoring and administration system built using Flask and Firebase.",
+    "tech": ["Flask", "Firebase", "Bootstrap"],
+    "image": "labmate.png",
+    "notice": "This project requires active Firebase cloud services for deployment. Public hosting is currently unavailable. Screenshots and technical documentation are available.",
+    "screenshots": "https://drive.google.com/drive/folders/1HEbKrIgRScndcA09ljuLagqTSkySrC1x",
+    "case_study": "labmate_casestudy.pdf"
+  }
+]

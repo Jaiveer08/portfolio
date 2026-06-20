@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <meta name="description" content="Jaiveer MG - Full Stack Developer Portfolio">
+    <meta name="keywords" content="Python, Flask, Django, Full Stack Developer, AI Projects">
+    <meta name="author" content="Jaiveer MG">
+
+    <title>Jaiveer Portfolio</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span>Jaiveer MG</span>
+    </div>
+
+    <div class="links">
+        <a href="/"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="/projects"><i class="fa-solid fa-diagram-project"></i> Projects</a>
+        <a href="/contact"><i class="fa-solid fa-envelope"></i> Contact</a>
+    </div>
+</nav>
+
+<!-- PAGE CONTENT -->
+<div class="container">
+    {% block content %}{% endblock %}
+</div>
+
+<!-- SCRIPTS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+<script>
+    AOS.init({
+        duration: 800,
+        once: true
+    });
+</script>
+
+<footer class="footer">
+    <p>© 2026 Jaiveer MG. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

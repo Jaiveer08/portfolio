@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<!-- CONTACT HERO -->
+<section class="hero" data-aos="fade-up">
+
+    <h1>Let’s Connect 🤝</h1>
+
+    <p style="margin-top:10px; color:#9ca3af;">
+        Open to internships, collaborations, and backend development roles.
+    </p>
+
+</section>
+
+<!-- CONTACT INFO CARDS -->
+<section class="grid" data-aos="fade-up">
+
+    <div class="card">
+        <h2>📧 Email</h2>
+        <p>mgjaiveer05@gmail.com</p>
+    </div>
+
+    <div class="card">
+        <h2>💻 GitHub</h2>
+        <p>github.com/Jaiveer08</p>
+        <a href="https://github.com/Jaiveer08" target="_blank">Visit</a>
+    </div>
+
+    <div class="card">
+        <h2>🔗 LinkedIn</h2>
+        <p>linkedin.com/in/jaiveer-m-g</p>
+        <a href="https://www.linkedin.com/in/jaiveer-m-g" target="_blank">Visit</a>
+    </div>
+
+</section>
+
+<section class="resume" data-aos="fade-up" style="text-align:center; margin-top:80px;">
+    <h2> Find My resume for Your Reference</h2>
+    <a href="{{ url_for('static', filename='documents/Jaiveer_CV.pdf') }}"
+    target="_blank"
+    class="btn-primary">
+    📄 View Resume
+    </a>
+</section>
+<!-- CTA SECTION -->
+<section class="about-preview" data-aos="fade-up" style="text-align:center; margin-top:80px;">
+
+    <h2>Want to build something together?</h2>
+
+    <p style="max-width:600px; margin:15px auto; color:#9ca3af;">
+        I’m always open to working on interesting backend systems, AI tools,
+        and real-world problem-solving projects.
+    </p>
+
+    <a href="mailto:mgjaiveer05@gmail.com" class="btn-primary">
+        📩 Send Email
+    </a>
+
+</section>
+
+{% endblock %}

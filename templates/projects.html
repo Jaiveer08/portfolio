@@ -1,0 +1,136 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container">
+
+    <!-- PAGE HEADER -->
+    <section class="page-header" data-aos="fade-up">
+
+        <h1>Projects</h1>
+
+        <p>
+            A showcase of full-stack applications, AI-powered solutions,
+            backend systems, and real-world software projects built using
+            modern technologies.
+        </p>
+
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects-section">
+
+        <div class="grid">
+
+            {% for project in projects %}
+
+            <div class="card project-card" data-aos="fade-up">
+
+                <!-- PROJECT IMAGE -->
+                {% if project.image %}
+                <div class="project-image">
+                    <img
+                        src="{{ url_for('static', filename='images/' + project.image) }}"
+                        alt="{{ project.title }}">
+                </div>
+                {% endif %}
+
+                <!-- PROJECT CONTENT -->
+                <div class="project-content">
+
+                    <!-- TITLE -->
+                    <h2>{{ project.title }}</h2>
+
+                    <!-- DESCRIPTION -->
+                    <p class="project-description">
+                        {{ project.description }}
+                    </p>
+
+                    <!-- TECH STACK -->
+                    <div class="tags">
+
+                        {% for tech in project.tech %}
+                        <span>{{ tech }}</span>
+                        {% endfor %}
+
+                    </div>
+
+                    <!-- PROJECT NOTICE -->
+                    {% if project.notice %}
+                    <div class="project-notice">
+                        ℹ️ {{ project.notice }}
+                    </div>
+                    {% endif %}
+
+                    <!-- PROJECT LINKS -->
+                    <div class="project-links">
+
+                        {% if project.github %}
+                        <a href="{{ project.github }}"
+                           target="_blank"
+                           class="btn-secondary">
+                            GitHub
+                        </a>
+                        {% endif %}
+
+                        {% if project.live %}
+                        <a href="{{ project.live }}"
+                           target="_blank"
+                           class="btn-primary">
+                            Live Demo
+                        </a>
+                        {% endif %}
+
+                        {% if project.screenshots %}
+                        <a href="{{ project.screenshots }}"
+                           target="_blank"
+                           class="btn-secondary">
+                            📸 Screenshots
+                        </a>
+                        {% endif %}
+
+                        {% if project.case_study %}
+                        <a href="{{ url_for('static', filename='documents/labmate_casestudy.pdf') }}"
+                           target="_blank"
+                           class="btn-secondary">
+                            📄 Case Study
+                        </a>
+                    {% endif %}
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+    </section>
+
+    <!-- GITHUB CTA -->
+    <section class="contact" data-aos="fade-up">
+
+        <h2>Explore More Projects</h2>
+
+        <p>
+            Visit my GitHub profile to explore additional repositories,
+            experiments, and development work.
+        </p>
+
+        <div class="cta-buttons">
+
+            <a href="https://github.com/Jaiveer08"
+               target="_blank"
+               class="btn-primary">
+                View GitHub Profile
+            </a>
+
+        </div>
+
+    </section>
+
+</div>
+
+{% endblock %}
